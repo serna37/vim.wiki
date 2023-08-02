@@ -1,14 +1,19 @@
 # My action cheat sheet
+
+If you use this vimrc and plugins are active, you can use there keymaps.<br>
+The `cheat sheet popup` is disabled by default, However you can always see the `cheat sheet in popup window` by
+`Space`*3times.<br>
+
 ## Basic
-- normal vim
-- fzf popup window
+- default vim
+- default fzf popup window
 
 ## WINDOW
 - Ctrl + q/n : prev / next buffer
 - Space x : close buffer
 - Ctrl + hjkl : move window forcus
 - ↑↓←→ : resize window
-- Space t : terminal (bottom)
+- Space t : terminal (popup window)
 - Space z : zen mode
 
 ## MOTION
