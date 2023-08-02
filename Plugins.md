@@ -1,3 +1,5 @@
+# plugins list
+my vimrc doesn't use plugins by default, but use `PlugInstall` command can install plugins.<br>
 
 # plugins
 - easymotion/vim-easymotion
