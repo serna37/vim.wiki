@@ -3,7 +3,6 @@ my vimrc doesn't use plugins by default, but use `PlugInstall` command can insta
 
 # plugins
 - easymotion/vim-easymotion
-- jiangmiao/auto-pairs
 - mhinz/vim-startify
 - junegunn/fzf
 - junegunn/fzf.vim
